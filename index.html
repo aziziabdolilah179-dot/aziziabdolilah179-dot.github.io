@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبد الاله عزيزي أنيميشن: دروس الأنيميشن والستيكمان بالدارجة</title>
+<meta name="claude:search" content="موقع بالدارجة فيه دروس قصيرة على الأنيميشن والستيكمان من التيليفون. Darija animation and stickman lessons with a helper that prepares an AI scenario prompt.">
+<meta name="description" content="دروس مجانية بالدارجة المغربية: كيفاش تصاوب أنيميشن، ستيكمان وموشن غرافيك غير بالتيليفون.">
+<!-- حط هنا الكود ديال Google Search Console -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8e7;--ink:#16213e;--hi:#ffcf33;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121a30;--ink:#f6f1e1;--hi:#7a5b00;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.9 Cairo,Tahoma,sans-serif}
+main,header,footer{max-width:40rem;margin:auto;padding:20px}
+h1{font-size:2.4rem;line-height:1.3;margin:0}
+h2{background:var(--hi);padding:4px 12px;border-radius:4px;font-size:1.3rem}
+a{color:inherit}
+article{margin-bottom:40px}
+svg{width:110px;stroke:currentColor;stroke-width:5;fill:none;stroke-linecap:round}
+.arm{transform-origin:50px 55px;animation:w .7s ease-in-out infinite alternate}
+@keyframes w{to{transform:rotate(-35deg)}}
+@media(prefers-reduced-motion:reduce){.arm{animation:none}}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 100 130" aria-hidden="true"><circle cx="50" cy="28" r="17"/><path d="M50 45V85L30 122M50 85l20 37M50 55L22 78"/><path class="arm" d="M50 55L82 38"/></svg>
+<h1>عبد الاله عزيزي أنيميشن</h1>
+<p>دروس بالدارجة على الأنيميشن والستيكمان، بلا PC.</p>
+<nav><a href="#stickman">أول ستيكمان</a> | <a href="#apps">التطبيقات</a> | <a href="#story">السيناريو</a></nav>
+</header>
+<main>
+<article id="stickman">
+<h2>كيفاش تحرك أول ستيكمان؟</h2>
+<p>الأنيميشن هي تصاور كتدوز بالزربة، وكل تصويرة فيها تغيير صغير. بدا بحركة وحدة: يد كتسلم.</p>
+<ol><li>رسم الراس، الجسم، اليدين والرجلين.</li><li>كوبي التصويرة وحرك غير اليد شوية.</li><li>عاود حتى توصل لـ8 تصاور.</li><li>شغلها بـ12 تصويرة فالثانية وشوف النتيجة.</li></ol>
+<p>إلا بانت الحركة سريعة بزاف، زيد تصاور ما بين الوضعيات.</p>
+</article>
+<article id="apps">
+<h2>أشمن تطبيق نختار؟</h2>
+<p><b>FlipaClip</b> مناسب للرسم تصويرة بتصويرة. <b>Stick Nodes</b> فيه شخصيات كتحرك من المفاصل، وساهل للمبتدئين. <b>CapCut</b> للمونتاج والصوت. بعض الخصائص فيهم بالخلاص وتقدر تتبدل.</p>
+</article>
+<article id="story">
+<h2>كيفاش تكتب سيناريو قصير؟</h2>
+<p>فيديو ديال 20 ثانية كيحتاج تلاتة ديال الحوايج: بداية كتشد (سؤال ولا مشكل)، حدث واحد، ونهاية ماشي متوقعة.</p>
+<p>مثال: ستيكمان ناعس، التيليفون كيفيقو ويقول ليه: «صافي، اليوم أنا لي غنرتاح».</p>
+</article>
+<article id="ai">
+<h2>سيناريو بالذكاء الاصطناعي</h2>
+<p><label for="t">على شنو الفيديو ديالك؟</label><br><input id="t" style="font:inherit;width:100%;box-sizing:border-box" placeholder="مثلاً: ستيكمان فالامتحان"></p>
+<button id="b" style="font:inherit;background:var(--hi);color:inherit">وجد الطلب وكوبيه</button>
+<p><textarea id="o" readonly rows="4" style="font:inherit;width:100%;box-sizing:border-box" aria-label="الطلب"></textarea></p>
+<p id="s" role="status"></p>
+<p>لصق الطلب فـ<a href="https://claude.ai">Claude</a> ولا <a href="https://gemini.google.com">Gemini</a>.</p>
+</article>
+</main>
+<script>
+b.onclick=function(){
+if(!t.value.trim()){s.textContent='كتب الموضوع أولاً.';return}
+o.value='كتب ليا بالدارجة المغربية سيناريو ديال فيديو ستيكمان فيه 20 ثانية على: '+t.value.trim()+'. قسمو لمشاهد، وكل مشهد فيه الحركة والهضرة، وسالي بنكتة.';
+o.select();
+var f=function(){s.textContent='كوبي النص بيدك.'};
+if(navigator.clipboard)navigator.clipboard.writeText(o.value).then(function(){s.textContent='تكوبا الطلب.'},f);else f();
+};
+</script>
+<footer>© 2026 عبد الاله عزيزي أنيميشن</footer>
+</body>
+</html>
